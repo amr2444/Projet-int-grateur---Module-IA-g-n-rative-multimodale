@@ -1,0 +1,21 @@
+requete_id,requete,elements_attendus
+B01,courbe de performance de la pompe : hauteur et rendement en fonction du débit,manuel_pompe_cp50#p04#figure01 ; technote_cavitation_en#p01#figure01
+B02,vue éclatée de la pompe avec les pièces numérotées,manuel_pompe_cp50#p05#figure01 ; schema_vue_eclatee_cp50#p01#figure01 ; proc_remplacement_roulements_cp50#p01#figure01
+B03,panneau de commande avec voyants lumineux et afficheur,codes_alarme_pompes#p01#figure01 ; manuel_pompe_cp50#p08#figure01 ; codes_alarme_compresseurs#p01#figure01 ; manuel_compresseur_vs37#p07#figure01 ; manuel_compresseur_ps11#p05#figure01 ; photo_panneau_pompe_a01#p01#photo01 ; photo_panneau_comp_a01#p01#photo01
+B04,schéma électrique avec moteurs et contacteurs,schema_electrique_armoire_pompes#p01#figure01 ; schema_electrique_compresseur_vs37#p01#figure01 ; manuel_compresseur_vs37#p11#figure01
+B05,schéma de tuyauterie de la station de pompage avec la bâche et les vannes,schema_pid_station_sp1#p01#figure01 ; proc_amorcage_demarrage_pompes#p01#figure01
+B06,coupe de la garniture mécanique,manuel_pompe_cp50#p11#figure01 ; proc_remplacement_garniture_cp50#p01#figure01 ; proc_vidange_cp50_v2#p02#figure01 ; schema_vue_eclatee_cp50#p02#figure01
+B07,alignement de l'accouplement entre moteur et pompe avec des comparateurs,manuel_pompe_cp50#p06#figure01 ; proc_alignement_accouplement#p01#figure01
+B08,circuit d'air et d'huile du compresseur à vis,manuel_compresseur_vs37#p04#figure01 ; schema_circuit_air_huile_vs37#p01#figure01 ; proc_remplacement_filtres_vs37#p01#figure01 ; proc_vidange_huile_vs37_v2#p02#figure01
+B09,graphique en barres de la consommation électrique mensuelle,rapport_audit_air_comprime#p01#figure01
+B10,manomètre à aiguille indiquant la pression,photo_manometre_ps11#p01#photo01
+B11,plaque signalétique métallique de la pompe,photo_plaque_cp50#p01#photo01 ; photo_plaque_floue_pompe#p01#photo01
+B12,voyant orange allumé,photo_voyant_orange_gros_plan#p01#photo01 ; photo_panneau_pompe_a01#p01#photo01 ; photo_panneau_comp_a01#p01#photo01
+B13,pompe multicellulaire en coupe avec plusieurs roues en série,manuel_pompe_cm80#p04#figure01
+B14,compresseur à piston monté sur un réservoir avec des courroies,manuel_compresseur_ps11#p04#figure01
+B15,photo du contrôleur d'un compresseur,photo_panneau_comp_a01#p01#photo01 ; manuel_compresseur_vs37#p07#figure01 ; codes_alarme_compresseurs#p01#figure01
+B16,page scannée d'une procédure de vidange,proc_vidange_cp50_v1#p01#page01 ; proc_vidange_cp50_v1#p02#page01 ; proc_vidange_cp50_v1#p03#page01 ; proc_vidange_huile_vs37_v1#p01#page01 ; proc_vidange_huile_vs37_v1#p02#page01 ; proc_vidange_huile_vs37_v1#p03#page01
+B17,formulaire de contrôle rempli et scanné,checklist_inspection_pompes#p01#page01 ; checklist_inspection_pompes#p02#page01
+B18,photo floue et illisible,photo_plaque_floue_pompe#p01#photo01
+B19,deux pompes installées en parallèle avec clapets anti-retour,schema_pid_station_sp1#p01#figure01 ; proc_amorcage_demarrage_pompes#p01#figure01
+B20,démarrage étoile-triangle du moteur,schema_electrique_compresseur_vs37#p01#figure01 ; manuel_compresseur_vs37#p11#figure01

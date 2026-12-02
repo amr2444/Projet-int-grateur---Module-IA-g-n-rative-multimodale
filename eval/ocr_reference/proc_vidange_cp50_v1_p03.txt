@@ -1,0 +1,24 @@
+PM-CP50-02 – Vidange palier CP-50 (v1)                                                         v1 (2023-06)
+
+
+
+ 4. Remise en service
+  1. Déconsigner selon FS-P-01.
+  2. Amorcer et démarrer la pompe (manuel CP-50, chapitre 6).
+  3. Vérifier l'absence de fuite après 15 minutes de fonctionnement.
+  4. Remettre le compteur d'heures à zéro (S3 appuyé 5 s).
+  5. Renseigner l'intervention dans la GMAO (code P-30).
+
+ 5. Critères d'acceptation
+ Contrôle                                                          Critère
+ Fuite garniture                                                   < 10 gouttes / min
+ Température palier après 30 min                                   < 70 °C
+ Couple vis couvercle                                              25 N·m
+
+ ATTENTION – Version 1 – juin 2023. Document archivé (copie papier scannée).
+
+
+
+
+Document synthétique – usage pédagogique MaintiDoc (EMSI 2026) – marques et données fictives      Page 3/3
+

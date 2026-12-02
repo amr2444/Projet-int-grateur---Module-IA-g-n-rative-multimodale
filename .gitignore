@@ -1,6 +1,7 @@
 # Secrets : jamais dans le dépôt
 .env
 .env.*
+!.env.example
 *.key
 *.pem
 secrets/
@@ -20,3 +21,9 @@ models/
 Thumbs.db
 .vscode/
 .idea/
+# Données produites par l'ingestion et l'indexation (régénérables)
+data/
+qdrant_storage/
+.pytest_cache/
+# Caches des modèles
+.cache/

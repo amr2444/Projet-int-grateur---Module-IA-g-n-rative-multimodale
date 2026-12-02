@@ -1,0 +1,8 @@
+source_id,titre,auteur_ou_organisation,type,date_publication,url,themes,consulte_le,verifie_par
+S1,Introducing Contextual Retrieval,Anthropic,rapport technique,2024-09,https://www.anthropic.com/news/contextual-retrieval,decoupage ; recherche_hybride ; evaluation,,
+S2,"BGE M3-Embedding: Multi-Lingual, Multi-Functionality, Multi-Granularity Text Embeddings Through Self-Knowledge Distillation","J. Chen, S. Xiao, P. Zhang, K. Luo, D. Lian, Z. Liu (BAAI, USTC)",article scientifique,2024-02,https://arxiv.org/abs/2402.03216,recherche_hybride ; decoupage,,
+S3,Reciprocal Rank Fusion outperforms Condorcet and individual Rank Learning Methods,"G. V. Cormack, C. L. A. Clarke, S. Büttcher (SIGIR 2009, texte fondateur)",article scientifique,2009-07,https://plg.uwaterloo.ca/~gvcormac/cormacksigir09-rrf.pdf,recherche_hybride,,
+S4,Filtering in Vector Search: When to Use What,Qdrant,documentation,2026,https://qdrant.tech/documentation/search-design/vector-search-filtering/,metadonnees_acces,,
+S5,Indexing (payload index),Qdrant,documentation,2026,https://qdrant.tech/documentation/manage-data/indexing/,metadonnees_acces,,
+S6,ColPali: Efficient Document Retrieval with Vision Language Models,"M. Faysse, H. Sibille, T. Wu, B. Omrani, G. Viaud, C. Hudelot, P. Colombo",article scientifique,2024-06,https://arxiv.org/abs/2407.01449,recherche_multimodale ; evaluation,,
+S7,LLM08:2025 Vector and Embedding Weaknesses,OWASP GenAI Security Project,documentation,2024-11,https://genai.owasp.org/llmrisk/llm082025-vector-and-embedding-weaknesses/,metadonnees_acces,,

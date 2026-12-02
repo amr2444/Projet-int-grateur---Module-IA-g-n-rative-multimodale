@@ -1,0 +1,23 @@
+# Utilisateurs fictifs de démonstration et groupes d'accès (livrable 2, partie 2.4).
+# Les groupes correspondent à la colonne groupe_acces de corpus/inventaire.csv.
+# Un utilisateur voit un élément si AU MOINS UN de ses groupes figure dans groupes_acces.
+# Aucune donnée personnelle réelle : identifiants et noms sont fictifs.
+
+groupes:
+  techniciens_pompes: "Techniciens habilités sur la famille pompes"
+  techniciens_compresseurs: "Techniciens habilités sur la famille compresseurs"
+  responsables: "Responsables maintenance (accès à tout le corpus)"
+
+utilisateurs:
+  tech_pompes:
+    nom: "Technicien pompes (fictif)"
+    groupes: [techniciens_pompes]
+  tech_compresseurs:
+    nom: "Technicien compresseurs (fictif)"
+    groupes: [techniciens_compresseurs]
+  resp_maintenance:
+    nom: "Responsable maintenance (fictif)"
+    groupes: [responsables]
+  tech_polyvalent:
+    nom: "Technicien polyvalent (fictif, cas de test)"
+    groupes: [techniciens_pompes, techniciens_compresseurs]

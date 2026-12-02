@@ -1,0 +1,6 @@
+composant,option,qualite,temps,memoire,licence,decision,details
+OCR,tesseract,CER 8.9% ; WER 20.7% ; valeurs clés 20/20,26.9 s pour 10 pages (2.7 s/page),390 Mo (pic),Apache-2.0,Retenu,"4 documents scannés, 10 pages, 200 dpi, CPU"
+OCR,easyocr,CER 28.2% ; WER 42.6% ; valeurs clés 18/20,277.5 s pour 10 pages (27.8 s/page),3765 Mo (pic),Apache-2.0,Écarté,"4 documents scannés, 10 pages, 200 dpi, CPU"
+Encodeur texte-image,st:clip-ViT-B-32-multilingual-v1,Recall@5 65% (13/20 requêtes) ; MRR@10 0.48,170.9 s (chargement + 44 images + 20 requêtes),1006 Mo (pic),Apache-2.0,Écarté,"20 requêtes en français, 44 images du corpus, CPU"
+Encodeur texte-image,openclip:xlm-roberta-base-ViT-B-32/laion5b_s13b_b90k,Recall@5 90% (18/20 requêtes) ; MRR@10 0.72,126.6 s (chargement + 44 images + 20 requêtes),3422 Mo (pic),MIT,Retenu,"20 requêtes en français, 44 images du corpus, CPU"
+Encodeur texte-image,openclip:ViT-B-32/laion2b_s34b_b79k,Recall@5 70% (14/20 requêtes) ; MRR@10 0.58,54.2 s (chargement + 44 images + 20 requêtes),1435 Mo (pic),MIT,Écarté,"20 requêtes en français, 44 images du corpus, CPU"

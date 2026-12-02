@@ -1,0 +1,31 @@
+PM-CP50-02 – Vidange palier CP-50 (v1)                                                         v1 (2023-06)
+
+
+
+ PROCÉDURE PM-CP50-02 – Vidange palier et contrôle garniture
+ (v1)
+ Rubrique                                 Valeur
+ Équipements                              POMPE-A-01, POMPE-A-02 (CP-50)
+ Déclencheur                              Code P-30 (2000 h) ou huile dégradée
+ Durée estimée                            1 h 30
+ Habilitation                             Mécanicien niveau 1 + consignation
+ Date d'application                       juin 2023
+ Statut                                   Remplacée par v2 (02/2025)
+
+ Matériel
+  • Huile huile minérale ISO VG 68 (MD-Lub P68), 0,4 L
+  • Bac de récupération 2 L, chiffons
+  • Clé dynamométrique 10–60 N·m
+  • Joint de bouchon de vidange neuf
+  • Lampe, miroir d'inspection
+
+ 1. Préparation
+  1. Basculer la production sur la pompe de secours.
+  2. Consigner la pompe (fiche FS-P-01) : Q1 cadenassé, vannes fermées.
+  3. Attendre que la température du palier soit inférieure à 40 °C.
+
+
+
+
+Document synthétique – usage pédagogique MaintiDoc (EMSI 2026) – marques et données fictives      Page 1/3
+

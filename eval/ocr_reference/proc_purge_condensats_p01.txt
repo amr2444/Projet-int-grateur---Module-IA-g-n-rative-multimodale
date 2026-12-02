@@ -1,0 +1,19 @@
+PM-AIR-06 – Purge condensats                                                                   v1 (2022-03)
+
+
+
+ PROCÉDURE PM-AIR-06 – Purge des condensats
+ L'air comprimé contient de l'eau qui se condense dans le réservoir et les tuyauteries. Une purge
+ défaillante entraîne de l'eau dans le réseau, de la corrosion et le code A-40 sur les VS-37.
+
+ VS-37 – purgeur électronique
+  1. Appuyer sur le bouton TEST du purgeur : une décharge doit être entendue.
+  2. Si aucune décharge : consigner, dépressuriser, nettoyer le tamis du purgeur.
+  3. Vérifier la ligne de purge jusqu'au séparateur eau/huile.
+  4. Acquitter A-40.
+
+
+
+
+Document synthétique – usage pédagogique MaintiDoc (EMSI 2026) – marques et données fictives      Page 1/2
+

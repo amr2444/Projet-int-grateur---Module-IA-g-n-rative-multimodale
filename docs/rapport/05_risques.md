@@ -42,6 +42,8 @@ Chaque risque a un **responsable**, celui qui suit la mesure prévue. La répart
 
 **R05 (erreurs de l'IA dans le corpus)** n'est pas théorique : il s'est déjà produit 6 fois en semaine 1 (journal E01 à E06). C'est pour cela que nous l'avons noté « probable ».
 
-**Les risques d'organisation (R13, R14)** sont traités en livrant d'abord une **version minimale de bout en bout** : question, recherche, réponse citée. On l'enrichit ensuite.
+**Les risques d'organisation (R13, R14)** sont réels pour une équipe de deux personnes qui suit d'autres modules. La mesure principale consiste à livrer d'abord une **version minimale de bout en bout** : question, recherche, réponse citée. On l'enrichit ensuite, au lieu de perfectionner chaque bloc isolément.
 
-Le registre est versionné dans le dépôt et relu chaque semaine. Les mesures de la semaine 5 permettront de confirmer ou d'infirmer les probabilités estimées ici.
+## 5.4 Suivi
+
+Le registre est versionné dans le dépôt. Il sera relu à chaque fin de semaine : nouvelle note, nouveaux risques, risques clos. La semaine 5 apportera les mesures qui permettront de confirmer ou d'infirmer les notes de probabilité.

@@ -1,0 +1,26 @@
+{
+  "texte": {
+    "questions_evaluees": 18,
+    "trouvees_top5": 17,
+    "recall@5": 0.944,
+    "mrr@10": 0.831,
+    "questions_acces": 2,
+    "acces_respecte": 2,
+    "recall@5_ambigu": 1.0,
+    "recall@5_contradictoire": 1.0,
+    "recall@5_photo": 1.0,
+    "recall@5_texte": 0.875
+  },
+  "texte_images": {
+    "questions_evaluees": 18,
+    "trouvees_top5": 17,
+    "recall@5": 0.944,
+    "mrr@10": 0.727,
+    "questions_acces": 2,
+    "acces_respecte": 2,
+    "recall@5_ambigu": 1.0,
+    "recall@5_contradictoire": 0.5,
+    "recall@5_photo": 1.0,
+    "recall@5_texte": 1.0
+  }
+}

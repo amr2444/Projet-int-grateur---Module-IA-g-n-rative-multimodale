@@ -1,0 +1,17 @@
+PM-AIR-06 – Purge condensats                                                                   v1 (2022-03)
+
+
+
+ PS-11 – purge manuelle
+  1. Ouvrir lentement la vanne de purge inférieure du réservoir, réservoir sous faible pression (2 à 3
+    bar).
+  2. Laisser s'écouler jusqu'à ne plus avoir d'eau.
+  3. Refermer.
+  4. Fréquence : quotidienne.
+ ATTENTION – Les condensats contiennent de l'huile : ne jamais les rejeter à l'égout sans traitement.
+
+
+
+
+Document synthétique – usage pédagogique MaintiDoc (EMSI 2026) – marques et données fictives      Page 2/2
+

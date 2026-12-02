@@ -1,0 +1,40 @@
+# MaintiDoc – livrable 2 (RAG multimodal : ingestion, recherche, contrôle d'accès)
+# Python 3.11 recommandé (même version que le TP RAG du cours).
+# Versions figées pour la reproductibilité. Installation : pip install -r requirements.txt
+
+# --- Modèles (CPU suffisant pour notre corpus) ---
+torch==2.5.1
+torchvision==0.20.1
+transformers==4.46.3
+sentence-transformers==3.3.1      # BGE-M3 (embeddings texte) et CLIP multilingue (sentence-transformers)
+open_clip_torch==2.29.0           # encodeurs texte-image OpenCLIP (benchmark)
+timm==1.0.12
+
+# --- Ingestion ---
+pymupdf==1.25.1                   # extraction texte, tableaux, images (imposé)
+pytesseract==0.3.13               # OCR n°1 (nécessite le logiciel Tesseract + langue fra)
+easyocr==1.7.2                    # OCR n°2 (benchmark)
+
+# --- Stockage (imposé : Qdrant, PostgreSQL, MinIO) ---
+qdrant-client==1.12.1
+psycopg[binary]==3.2.3
+minio==7.2.12
+
+# --- API et interface (imposé : FastAPI, Streamlit) ---
+fastapi==0.115.6
+uvicorn==0.32.1
+python-multipart==0.0.19
+streamlit==1.40.2
+requests==2.32.3
+
+# --- Utilitaires ---
+numpy==1.26.4
+pandas==2.2.3
+pillow==11.0.0
+pyyaml==6.0.2
+python-dotenv==1.0.1
+psutil==6.1.0                     # mesure de la mémoire (benchmarks)
+
+# --- Tests ---
+pytest==8.3.4
+httpx==0.28.1                     # client de test FastAPI

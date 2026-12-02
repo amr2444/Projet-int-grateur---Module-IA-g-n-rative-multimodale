@@ -1,0 +1,21 @@
+question_id,question,photo,utilisateur,elements_attendus,type_question
+Q01,Que signifie le code d'alarme P-21 sur l'armoire des pompes ?,,tech_pompes,manuel_pompe_cp50 p.9 ; codes_alarme_pompes p.2,texte
+Q02,Que signifie ce voyant orange allumé sur ce panneau ?,eval/photos/q_panneau_pompe.jpg,tech_pompes,manuel_pompe_cp50 p.8 ; codes_alarme_pompes p.1 ; photo_panneau_pompe_a01 p.1,photo
+Q03,Quel couple de serrage pour les vis du couvercle de garniture de la pompe CP-50 ?,,tech_pompes,proc_vidange_cp50_v2 p.2 ; manuel_pompe_cp50 p.11 ; proc_remplacement_garniture_cp50 p.2 ; proc_vidange_cp50_v1 p.2,contradictoire
+Q04,Tous les combien d'heures faut-il vidanger l'huile du compresseur VS-37 ?,,tech_compresseurs,proc_vidange_huile_vs37_v2 p.1 ; manuel_compresseur_vs37 p.9 ; proc_vidange_huile_vs37_v1 p.1,contradictoire
+Q05,Que signifie l'alarme affichée sur ce contrôleur ?,eval/photos/q_panneau_compresseur.jpg,tech_compresseurs,codes_alarme_compresseurs p.2 ; manuel_compresseur_vs37 p.8 ; manuel_compresseur_vs37 p.7 ; codes_alarme_compresseurs p.1,photo
+Q06,Quelle est la pression maximale autorisée pour ce réservoir ?,eval/photos/q_manometre.jpg,tech_compresseurs,manuel_compresseur_ps11 p.3 ; manuel_compresseur_ps11 p.2 ; codes_alarme_compresseurs p.3 ; photo_manometre_ps11 p.1,photo
+Q07,À quel équipement correspond cette plaque et quelles sont ses caractéristiques ?,eval/photos/q_plaque.jpg,tech_pompes,manuel_pompe_cp50 p.3 ; photo_plaque_cp50 p.1,photo
+Q08,Quelle est la référence du roulement côté accouplement repéré sur ce schéma ?,eval/photos/q_vue_eclatee.jpg,tech_pompes,manuel_pompe_cp50 p.5 ; schema_vue_eclatee_cp50 p.2 ; schema_vue_eclatee_cp50 p.1 ; proc_remplacement_roulements_cp50 p.1,photo
+Q09,Que signifie ce voyant orange ?,eval/photos/q_voyant_orange.jpg,tech_polyvalent,codes_alarme_pompes p.1 ; codes_alarme_compresseurs p.1 ; manuel_pompe_cp50 p.8 ; manuel_compresseur_vs37 p.7 ; photo_voyant_orange_gros_plan p.1,ambigu
+Q10,Le voyant orange fixe est allumé : que dois-je faire ?,,tech_polyvalent,manuel_pompe_cp50 p.8 ; codes_alarme_pompes p.3 ; codes_alarme_pompes p.1 ; manuel_compresseur_vs37 p.7 ; codes_alarme_compresseurs p.1,ambigu
+Q11,Où se trouve le filtre à huile sur ce circuit ?,eval/photos/q_circuit_compresseur.jpg,tech_compresseurs,manuel_compresseur_vs37 p.4 ; schema_circuit_air_huile_vs37 p.1 ; proc_vidange_huile_vs37_v2 p.2 ; manuel_compresseur_vs37 p.10,photo
+Q12,Montre-moi la courbe de performance de la pompe CP-50,,tech_pompes,manuel_pompe_cp50 p.4 ; technote_cavitation_en p.1,texte
+Q13,Comment réamorcer une pompe après un arrêt sur manque d'eau ?,,tech_pompes,proc_amorcage_demarrage_pompes p.3 ; proc_amorcage_demarrage_pompes p.2,texte
+Q14,L'alarme A-12 est-elle déjà arrivée sur le compresseur COMP-A-01 ?,,tech_compresseurs,historique_comp_a_01 p.1,texte
+Q15,Comment tester le purgeur électronique de condensats ?,,tech_compresseurs,proc_purge_condensats p.1,texte
+Q16,Quelles sont les causes de la cavitation et comment y remédier ?,,tech_pompes,technote_cavitation_en p.2 ; technote_cavitation_en p.1 ; manuel_pompe_cp50 p.4,texte
+Q17,À partir de quel niveau de vibrations une préalarme se déclenche-t-elle sur les pompes ?,,tech_pompes,manuel_pompe_cp50 p.9 ; codes_alarme_pompes p.2 ; guide_diagnostic_pompes p.2 ; manuel_pompe_cp50 p.7,texte
+Q18,Quel est le budget de maintenance des pompes pour 2026 ?,,tech_pompes,aucun (accès refusé : plan_maintenance_pompes_2026),acces
+Q19,Comment remplacer la garniture mécanique de la pompe CP-50 ?,,tech_compresseurs,aucun (accès refusé : proc_remplacement_garniture_cp50),acces
+Q20,Quel est le taux de fuite du réseau d'air comprimé selon l'audit ?,,resp_maintenance,rapport_audit_air_comprime p.1,texte

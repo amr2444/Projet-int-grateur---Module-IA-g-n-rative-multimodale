@@ -1,0 +1,29 @@
+PM-CP50-02 – Vidange palier CP-50 (v1)                                                         v1 (2023-06)
+
+
+
+ 2. Vidange du palier
+  1. Placer le bac sous le bouchon de vidange du palier.
+  2. Déposer le bouchon de remplissage puis le bouchon de vidange.
+  3. Laisser s'écouler complètement (environ 10 minutes). Observer l'huile : couleur, présence d'eau
+    ou de particules.
+  4. Remonter le bouchon de vidange avec un joint neuf, couple 25 N·m.
+  5. Remplir avec 0,4 L d'huile ISO VG 68 jusqu'au milieu du voyant de niveau.
+
+
+
+
+                              Schéma 1 – Repérage de la garniture et du couvercle (rep. D)
+
+ 3. Contrôle de la garniture
+  1. Déposer le protège-accouplement.
+  2. Inspecter la zone de la garniture : traces de fuite, cristaux, dépôts.
+  3. Contrôler le serrage des 4 vis du couvercle de garniture (rep. D) à la clé dynamométrique : 25
+    N·m, en croix.
+  4. Remonter le protège-accouplement.
+
+
+
+
+Document synthétique – usage pédagogique MaintiDoc (EMSI 2026) – marques et données fictives      Page 2/3
+
